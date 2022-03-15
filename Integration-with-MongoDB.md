@@ -1,18 +1,16 @@
 ## Setup toy data in MongoDB
 
-1. Launch shell
-``` mongo
-```
+1. Launch mongodb shell by typing on command-line: `mongo`
 1. Create db
 ```
 use test
 ```
-1. Load sample data
+3. Load sample data
 ```
 db.people.save({ firstname: "Nic", lastname: "Raboy" })
 db.people.save({ firstname: "Maria", lastname: "Raboy" })
 ```
-1. Do a sample query:
+4. Do a sample query:
 ```
 db.people.find({ firstname: "Nic" })
 ```
